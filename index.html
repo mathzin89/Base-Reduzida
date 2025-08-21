@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Frequências Ponderadas</title>
+  <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+<div class="container">
+  <h1>Frequências Ponderadas (SPSS .sav)</h1>
+  <button id="theme-toggle">Alternar Tema</button>
+  <section class="card">
+    <h2>1) Carregar arquivo .sav</h2>
+    <form id="upload-form">
+      <input type="file" id="file" name="file" accept=".sav" required/>
+      <button type="submit">Enviar</button>
+    </form>
+    <div id="upload-info" class="muted"></div>
+  </section>
+  <section class="card">
+    <h2>2) Escolher variáveis</h2>
+    <label for="target">Variáveis alvo (múltiplas):</label>
+    <select id="target" multiple disabled></select>
+    <label for="weight">Peso:</label>
+    <select id="weight" disabled></select>
+    <label class="checkbox"><input type="checkbox" id="include-missing"/> Incluir faltantes</label>
+    <button id="run" disabled>Calcular</button>
+    <button id="export" disabled>Exportar Excel</button>
+    <button id="clear" disabled>Remover banco</button>
+  </section>
+  <section class="card">
+    <h2>3) Resultado</h2>
+    <div id="result"></div>
+  </section>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
